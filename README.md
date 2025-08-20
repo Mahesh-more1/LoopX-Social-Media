@@ -2,6 +2,13 @@
 
 A modern, responsive social media web app designed to provide a seamless user experience for sharing stories, messaging, receiving notifications, and personalizing the interface through dynamic theme customization.
 
+## Live Demo
+
+Access the live demonstration of the application at:
+
+[Live Demo](https://mahesh-more1.github.io/LoopX-Social-Media/)  
+*Replace the link with the actual hosted URL when available.*
+
 ## Features
 
 - **User Stories & Posts:** Browse and share stories with captions and hashtags to engage with the community.
@@ -38,12 +45,6 @@ A modern, responsive social media web app designed to provide a seamless user ex
 - **Color Themes:** Multiple accent colors that update the interface dynamically.
 - **Backgrounds:** Light and dark background options for user comfort and accessibility.
 
-## Live Demo
-
-Access the live demonstration of the application at:
-
-[Live Demo](https://mahesh-more1.github.io/LoopX-Social-Media/)  
-*Replace the link with the actual hosted URL when available.*
 
 ## Production Considerations
 
